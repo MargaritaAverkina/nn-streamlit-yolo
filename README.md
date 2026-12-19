@@ -25,4 +25,4 @@ streamlit run app.py
 ```
 
 ## Деплой
-Додаток розгорнуто у **Streamlit Cloud**: [Відкрити застосунок]([ТУТ_ВСТАВ_ПОСИЛАННЯ_НА_STREAMLIT](https://nn-app-yolo-drdbca3vbj2msbbkatczfy.streamlit.app/)
+Додаток розгорнуто у **Streamlit Cloud**: [Відкрити застосунок](https://nn-app-yolo-drdbca3vbj2msbbkatczfy.streamlit.app/)
